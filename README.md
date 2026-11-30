@@ -1,3 +1,4 @@
+![Architecture CI/CD StationSki](https://github.com/user-attachments/assets/37f76363-e9e6-4378-902c-5c98befca469)
 # StationSki — Gestion de station de ski
 
 Application full-stack de gestion d'une station de ski. Elle centralise les skieurs, pistes, cours, moniteurs, inscriptions, créneaux de planning, abonnements, paiements et remboursements.
